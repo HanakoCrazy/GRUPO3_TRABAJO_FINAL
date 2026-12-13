@@ -5,7 +5,7 @@ Prototipo en Python para el curso **Lenguaje de Programación II · 2026-II · U
 ## Integrantes
 - Laura Isabel Oxsa Quispe
 - Nahomi Alessandra Anaya 
-- Valery Guerra
+- Ximena Valery Guerra Vilchez
 - Joel
 
 ## Objetivo
