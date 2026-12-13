@@ -1,0 +1,8 @@
+# El CSV del CDC pesa más de 100 MB: GitHub no acepta archivos de ese tamaño.
+# Cada integrante lo descarga al ejecutar el proyecto (la API lo baja solo).
+data/raw/*.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
