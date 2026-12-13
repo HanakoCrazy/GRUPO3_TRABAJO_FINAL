@@ -157,3 +157,28 @@ class ProcesadorDengue:
                      casos_alarma_grave=("alarma_o_grave", "sum"))
                 .reset_index())
 
+
+# ====================================================================== CLIMA
+class ProcesadorClima:
+    def limpiar(self, clima_diario):
+        datos = clima_diario.rename(columns={"time": "fecha",
+                                             "precipitation_sum": "lluvia_mm",
+                                             "temperature_2m_mean": "temp_media_c",
+                                             "temperature_2m_max": "temp_max_c"})
+        datos["fecha"] = pd.to_datetime(datos["fecha"])
+        antes = len(datos)
+        datos = datos.dropna(subset=["lluvia_mm", "temp_media_c"])
+        self.dias_sin_dato = antes - len(datos)
+        datos["anio"] = datos["fecha"].dt.year
+        datos["mes"] = datos["fecha"].dt.month
+        return datos
+
+    def agregar_mensual(self, datos):
+        mensual = (datos.groupby(["departamento", "anio", "mes"])
+                   .agg(lluvia_mm=("lluvia_mm", "sum"),
+                        temp_media_c=("temp_media_c", "mean"),
+                        temp_max_c=("temp_max_c", "mean"),
+                        dias=("fecha", "count"))
+                   .reset_index())
+        # Se descartan meses incompletos (por ejemplo, el mes en curso)
+        return mensual[mensual["dias"] >= 25].drop(columns="dias").round(2)
