@@ -8,6 +8,7 @@ Prototipo en Python para el curso **Lenguaje de Programación II · 2026-II · U
 - Ximena Valery Guerra Vilchez - 20250404
 - Adolfo Yoel de la torre contreras - 20250396
 
+
 ## Objetivo
 Identificar en qué departamentos y en qué meses conviene concentrar las acciones de prevención y control del dengue, y evaluar si la lluvia del mes anterior aporta información útil de alerta temprana.
 
