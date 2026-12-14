@@ -4,7 +4,7 @@ Prototipo en Python para el curso **Lenguaje de Programación II · 2026-II · U
 
 ## Integrantes
 - Laura Isabel Oxsa Quispe
-- Nahomi Alessandra Anaya Yarleque 
+- Nahomi Alessandra Anaya Yarleque - 20250380
 - Ximena Valery Guerra Vilchez - 20250404
 - Adolfo Yoel de la torre contreras - 20250396
 
