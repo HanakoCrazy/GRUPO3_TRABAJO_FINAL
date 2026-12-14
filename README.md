@@ -3,7 +3,7 @@
 Prototipo en Python para el curso **Lenguaje de Programación II · 2026-II · UNALM** que obtiene, procesa e integra datos de vigilancia epidemiológica del dengue (CDC-MINSA) y clima histórico (Open-Meteo) para apoyar decisiones de prevención y control vectorial en el Perú.
 
 ## Integrantes
-- Laura Isabel Oxsa Quispe
+- Laura Isabel Oxsa Quispe - 20250415
 - Nahomi Alessandra Anaya Yarleque - 20250380
 - Ximena Valery Guerra Vilchez - 20250404
 - Adolfo Yoel de la torre contreras - 20250396
